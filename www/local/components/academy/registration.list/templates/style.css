@@ -1,0 +1,32 @@
+/* Сводка по статусам */
+.academy-registration-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 20px;
+    padding: 16px 20px;
+    background: var(--events-bg, #F5F6F8);
+    border: 1px dashed var(--events-border, #E6E8EC);
+    border-radius: var(--events-radius-l, 16px);
+}
+
+.academy-registration-summary > p {
+    margin: 0;
+    color: var(--events-text, #16181D);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.academy-registration-summary > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.academy-registration-summary > ul li {
+    font-size: 14px;
+    color: var(--events-text-body, #2A2F38);
+}

@@ -1,0 +1,15 @@
+# Игнорируем всё в корне (включая env-docker и .idea)
+/*
+
+# Разрешаем сам .gitignore и папку www
+!/.gitignore
+!/www/
+
+# Внутри www игнорируем всё (bitrix, upload и т. д.)
+/www/*
+
+# Разрешаем внутри www только папку local
+!/www/local/
+
+# Игнорируем настройки PhpStorm внутри любых папок
+.idea/
