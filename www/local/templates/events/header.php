@@ -23,7 +23,7 @@ Asset::getInstance()->addString('<meta name="viewport" content="width=device-wid
 <body>
 <?php $APPLICATION->ShowPanel(); ?>
 <header class="events-header">
-    <a class="events-header__logo" href="<?= SITE_DIR ?>events/">Мероприятия</a>
+    <a class="events-header__logo" href="<?= SITE_DIR ?>events/about/">Мероприятия</a>
     <div class="events-header__slogan">
         <?php $APPLICATION->ShowProperty('slogan', 'Записывайтесь на мероприятия'); ?>
     </div>
